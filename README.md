@@ -47,7 +47,7 @@ Lalu buka **http://localhost:8000**
 2. **Settings → Pages → Deploy from a branch → `main` / `(root)` → Save**
 3. Tunggu 1-2 menit, situs live di `https://USERNAME.github.io/NAMA-REPO/`
 
-Bisa juga di-deploy ke Netlify atau Vercel. Tidak perlu build.
+Bisa juga di-deploy ke Netlify, Vercel, atau domain kamu sendiri. Tidak perlu build.
 
 ## 🗂️ Struktur proyek
 
