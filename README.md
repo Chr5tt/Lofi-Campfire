@@ -100,6 +100,6 @@ Sebagian situs memblokir pengunduhan lintas-situs (CORS). Jika gagal, link otoma
 
 <div align="center">
 
-Dibuat dengan 🔥 dan lagu favorit · Silakan fork dan modifikasi
+Dibuat oleh christ · Silakan fork dan modifikasi
 
 </div>
